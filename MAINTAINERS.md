@@ -63,7 +63,7 @@ This list is automatically generated from GitHub repository contributor data.
 - [@goutham-11-16](https://github.com/goutham-11-16)
 - [@nishilchavda](https://github.com/nishilchavda)
 - [@nxfu](https://github.com/nxfu)
-- [@steeben](https://github.com/steeben)
+- [@shteeeb](https://github.com/shteeeb)
 - [@yxyydev](https://github.com/yxyydev)
 - [@nimalanrao](https://github.com/nimalanrao)
 - [@Nishad-Amit](https://github.com/Nishad-Amit)
